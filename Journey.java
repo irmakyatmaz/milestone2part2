@@ -23,6 +23,7 @@ public class Journey {
         this.passengerType = passengerType;
     }
 
+
     public void showJourney() {
 
         System.out.println();
